@@ -1,0 +1,36 @@
+# ─────────────────────────────────────────────
+# Konfigurasi Scraping & Project
+# Edit bagian ini sesuai kebutuhan
+# ─────────────────────────────────────────────
+
+apps:
+  - name: "Gojek"
+    app_id: "com.gojek.app"
+    category: "transportasi & pesan antar"
+
+  - name: "Tokopedia"
+    app_id: "com.tokopedia.tkpd"
+    category: "e-commerce"
+
+  - name: "Shopee"
+    app_id: "com.shopee.id"
+    category: "e-commerce"
+
+scraping:
+  lang: "id"               # bahasa ulasan yang diambil
+  country: "id"            # negara
+  count_per_app: 3000      # jumlah ulasan per aplikasi (maks ~3500 per request)
+  sort: "most_relevant"    # most_relevant | newest
+  sleep_between: 2         # detik jeda antar request (hindari rate limit)
+
+labeling:
+  positive_min_score: 4    # rating 4-5 = Positif
+  negative_max_score: 2    # rating 1-2 = Negatif
+                           # rating 3   = Netral
+
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  models: "models"
+
+random_seed: 42

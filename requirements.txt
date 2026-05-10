@@ -1,0 +1,35 @@
+# ── Data Collection ─────────────────────────────────────────────
+google-play-scraper==1.2.7   # scraping ulasan Play Store
+
+# ── Data Manipulation ────────────────────────────────────────────
+pandas==2.2.2
+numpy==1.26.4
+
+# ── Visualisasi ──────────────────────────────────────────────────
+matplotlib==3.9.0
+seaborn==0.13.2
+wordcloud==1.9.3
+plotly==5.22.0
+
+# ── NLP & Text Processing ────────────────────────────────────────
+nltk==3.8.1
+PySastrawi==1.2.0            # stemmer & stopword bahasa Indonesia
+scikit-learn==1.5.0
+
+# ── Deep Learning (IndoBERT) ─────────────────────────────────────
+torch==2.3.0
+transformers==4.41.2
+datasets==2.19.2
+
+# ── Model Interpretability ───────────────────────────────────────
+shap==0.45.1
+lime==0.2.0.1
+
+# ── Deployment ───────────────────────────────────────────────────
+streamlit==1.35.0
+
+# ── Utilities ────────────────────────────────────────────────────
+pyyaml==6.0.1
+tqdm==4.66.4
+jupyter==1.0.0
+ipykernel==6.29.4
